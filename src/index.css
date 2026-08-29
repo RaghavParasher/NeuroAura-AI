@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Lexend:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-aura-dark text-slate-100 antialiased selection:bg-aura-violet selection:text-white transition-colors duration-500;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Sensory Theme Overrides */
+body.theme-calm-shield {
+  background-color: #0b1114 !important;
+  color: #d1d5db !important;
+}
+
+body.theme-calm-shield * {
+  animation: none !important;
+  transition: none !important;
+}
+
+body.theme-adhd-flow {
+  background-color: #060814 !important;
+}
+
+body.theme-bionic-dyslexia {
+  font-family: 'Lexend', sans-serif !important;
+  letter-spacing: 0.05em !important;
+  word-spacing: 0.1em !important;
+  line-height: 1.8 !important;
+}
+
+body.theme-deep-night {
+  background-color: #030408 !important;
+}
+
+.aura-glass {
+  background: rgba(14, 18, 36, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.aura-glass-card {
+  background: rgba(20, 26, 51, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.aura-canvas-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(129, 140, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(129, 140, 248, 0.04) 1px, transparent 1px);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080a14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(129, 140, 248, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(129, 140, 248, 0.6);
+}
